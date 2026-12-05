@@ -125,8 +125,9 @@
   "ASML (asml): HTTPError: HTTP Error 429: Too Many Requests",
   "Applied Materials (amat): HTTPError: HTTP Error 429: Too Many Requests",
   "Micron (micron): HTTPError: HTTP Error 429: Too Many Requests",
+  "Qualcomm (qualcomm): HTTPError: HTTP Error 429: Too Many Requests",
   "Boeing (boeing): HTTPError: HTTP Error 429: Too Many Requests"
  ],
  "discovered": [],
- "open": 486
+ "open": 484
 }
