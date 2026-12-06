@@ -108,6 +108,7 @@
   "Zoox"
  ],
  "failed": [
+  "JetZero (jetzero): HTTPError: HTTP Error 404: Not Found",
   "Scout AI (scoutai): HTTPError: HTTP Error 404: Not Found",
   "Allen Control Systems (allencontrolsystems): HTTPError: HTTP Error 404: Not Found",
   "Carbon Robotics (carbonrobotics): HTTPError: HTTP Error 404: Not Found",
